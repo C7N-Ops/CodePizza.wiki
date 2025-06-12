@@ -25,4 +25,4 @@
 
 ## 📄 Admin Stuff
 - [📦 License Info](../blob/main/LICENSE.md)
-- [🧑‍🍳 Maintainers](./Maintainers.md)
+- [🧑‍🍳 Maintainers](./Maintainers)
