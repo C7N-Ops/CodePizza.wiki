@@ -1,7 +1,7 @@
 # 🍕 CodePizza Wiki
 
 ## 📖 Start Here
-- [🏠 Welcome](../)
+- [🏠 Welcome](../Home)
 - [🍴 Contributing Guidelines](../blob/main/CONTRIBUTING.md)
 - [📜 Code of Conduct](../blob/main/CODE_OF_CONDUCT.md)
 
