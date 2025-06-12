@@ -17,7 +17,7 @@
 ## 🤝 Community
 - [🙋 How to Contribute](./Contribute.md)
 - [💬 Join the Pizza Party (Discord)](#)
-- [🧠 Philosophy](./Philosophy.md)
+- [🧠 Philosophy](./Philosophy)
 
 ## 🍽️ Ideas & Brainstorms
 - [🧠 Menu of Ideas](./Ideas)
