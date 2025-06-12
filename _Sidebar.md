@@ -20,7 +20,7 @@
 - [🧠 Philosophy](./Philosophy.md)
 
 ## 🍽️ Ideas & Brainstorms
-- [🧠 Menu of Ideas](./Ideas.md)
+- [🧠 Menu of Ideas](./Ideas)
 - [🍕 Hall of Failed Experiments](./HallOfShame.md)
 
 ## 📄 Admin Stuff
