@@ -24,5 +24,5 @@
 - [🍕 Hall of Failed Experiments](./HallOfShame.md)
 
 ## 📄 Admin Stuff
-- [📦 License Info](../blob/main/LICENSE)
+- [📦 License Info](../blob/main/LICENSE.md)
 - [🧑‍🍳 Maintainers](./Maintainers.md)
