@@ -9,7 +9,9 @@ This project is proudly hosted, maintained, and occasionally rescued from chaos 
 ## 🍕 Hosting Organization
 
 **C7N, Inc.**  
-*[@C7N-Ops](https://github.com/C7N-Ops)*
+![Org Badge](https://img.shields.io/badge/GitHub-Org-blue?logo=github&style=flat-square)
+
+*[@C7N-Ops](https://github.com/C7N-Ops)* 
  
 📍 A multifaceted company with big brains, bold ideas, and an unhealthy appreciation for branding.  
 🔗 [c7n.io](https://c7n.io)
@@ -23,8 +25,11 @@ This project is proudly hosted, maintained, and occasionally rescued from chaos 
 
 ## 👨‍💻 Primary Maintainer
 
-**Casey B**  
-*[@C7N-Cyber](https://github.com/C7N-Cyber)*  
+**Casey B.**   
+![Maintainer Badge](https://img.shields.io/badge/Maintainer-C7N--Cyber-success?style=flat-square&logo=github)
+
+*[@C7N-Cyber](https://github.com/C7N-Cyber)* 
+
 🧠 Nerd. Developer. Pizza Philosopher. Keeper of GitHub Secrets.  
 📍 Head Chef, C7N, Inc.
 
