@@ -6,7 +6,7 @@
 - [📜 Code of Conduct](../blob/main/CODE_OF_CONDUCT.md)
 
 ## 🛠️ Projects
-- [🚀 Project Roadmap](./Roadmap.md)
+- [🚀 Project Roadmap](./Roadmap)
 - [🧩 Experimental Tools](./Projects.md)
 
 ## 🧠 Learn & Explore
