@@ -7,7 +7,7 @@
 
 ## 🛠️ Projects
 - [🚀 Project Roadmap](./Roadmap)
-- [🧩 Experimental Tools](./Projects)
+- [🧩 Projects & Experiments](./Projects)
 
 ## 🧠 Learn & Explore
 - [📚 Guides & Tutorials](./Guides.md)
