@@ -3,7 +3,7 @@
 ## 📖 Start Here
 - [🏠 Welcome](./Home)
 - [🍴 Contributing Guidelines](./Contributing)
-- [📜 Code of Conduct](../blob/main/CODE_OF_CONDUCT.md)
+- [📜 Code of Conduct](./CoC)
 
 ## 🛠️ Projects
 - [🚀 Project Roadmap](./Roadmap)
@@ -15,7 +15,7 @@
 - [🎨 Branding & Assets](./Design.md)
 
 ## 🤝 Community
-- [🙋 How to Contribute](./Contribute.md)
+- [🙋 How to Contribute](./Contribute)
 - [💬 Join the Pizza Party (Discord)](#)
 - [🧠 Philosophy](./Philosophy)
 
