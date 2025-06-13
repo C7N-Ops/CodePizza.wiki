@@ -2,7 +2,7 @@
 
 ## 📖 Start Here
 - [🏠 Welcome](./Home)
-- [🍴 Contributing Guidelines](../blob/main/CONTRIBUTING.md)
+- [🍴 Contributing Guidelines](./Contributing)
 - [📜 Code of Conduct](../blob/main/CODE_OF_CONDUCT.md)
 
 ## 🛠️ Projects
